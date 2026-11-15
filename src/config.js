@@ -1,11 +1,10 @@
-import secondImage from '../Images/Second Image.png';
-import gomenImage from '../Images/Gomen.png';
+
 import illustration1 from '../Images/Illustration1.jpeg';
 import illustration2 from '../Images/Illustration2.jpeg';
 import posterDesign1 from '../Images/PosterDesign1.jpeg';
-import posterdesign2 from '../Images/PosterDesign2.jpeg'; 
-import posterdesign3 from '../Images/PosterDesign3.jpeg';
-import posterdesign4 from '../Images/PosterDesign4.jpeg';
+import posterdesign2 from '../Images/posterdesign2.jpeg';
+import posterdesign3 from '../Images/posterdesign3.jpeg';
+import posterdesign4 from '../Images/posterdesign4.jpeg';
 
 export const CONFIG = {
   brand: ['XODS'],
