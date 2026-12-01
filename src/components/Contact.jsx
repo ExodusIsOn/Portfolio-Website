@@ -5,6 +5,7 @@ import { Page, Title } from './ui.jsx';
 export default function Contact() {
   const c = CONFIG.contact;
   const [copied, setCopied] = useState(false);
+  const [phoneCopyStatus, setPhoneCopyStatus] = useState('');
 
   function done() {
     setCopied(true);
@@ -31,6 +32,35 @@ export default function Contact() {
     }
   }
 
+  async function copyPhone() {
+    try {
+      await navigator.clipboard.writeText(c.workContact.phone);
+    } catch {
+      const textarea = document.createElement('textarea');
+      textarea.value = c.workContact.phone;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      let copied = false;
+      try {
+        document.body.appendChild(textarea);
+        textarea.select();
+        copied = document.execCommand('copy');
+      } catch {
+        copied = false;
+      } finally {
+        textarea.remove();
+      }
+      if (!copied) {
+        setPhoneCopyStatus('Unable to copy number');
+        setTimeout(() => setPhoneCopyStatus(''), 1800);
+        return;
+      }
+    }
+
+    setPhoneCopyStatus('Copied to clipboard');
+    setTimeout(() => setPhoneCopyStatus(''), 1800);
+  }
+
   return (
     <Page>
       <Title text={c.title} />
@@ -45,6 +75,13 @@ export default function Contact() {
               </button>
             </div>
           </div>
+        </section>
+
+        <section className="sec">
+          <h2>Phone</h2>
+          <button className="contact-copy" type="button" onClick={copyPhone} aria-live="polite">
+            {phoneCopyStatus || c.workContact.label}
+          </button>
         </section>
 
         <section className="sec">

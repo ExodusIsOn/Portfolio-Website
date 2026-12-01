@@ -96,7 +96,8 @@ export const CONFIG = {
     otherWorks: []
   },
   contact: {
-    title: 'Let\u2019s make something together',
+    title: 'Let\u2019s work together',
+    workContact: { label: 'Work Contact', phone: '+60 1115676607' },
     socials: [
       { label: 'Instagram', href: 'https://www.instagram.com/jonath._.n?gwpx=MW0wYmxjcTRjejMwaw==' },
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jonathan-farrel-545520411/' }

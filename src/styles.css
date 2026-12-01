@@ -161,6 +161,8 @@ html.zoom-open .nav{z-index:31;background:rgba(var(--zoom-bg),.96);opacity:1;poi
 .social{list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px}
 .social a{font:400 clamp(22px,2.3vw,34px)/1.2 var(--serif);text-decoration:none;border-bottom:1px solid transparent}
 .social a:hover{border-color:#fff}
+.contact-copy{font:400 clamp(22px,2.3vw,34px)/1.2 var(--serif);text-align:left;border-bottom:1px solid transparent}
+.contact-copy:hover{border-color:#fff}
 .field{display:grid;gap:6px;margin-bottom:22px;max-width:640px}
 .field label{font-size:14px;color:var(--dim)}
 .field input,.field textarea{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.55);color:#fff;font:400 20px/1.4 var(--sans);padding:8px 0;outline:none;resize:none;border-radius:0}
