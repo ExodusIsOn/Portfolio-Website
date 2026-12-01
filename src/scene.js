@@ -241,7 +241,7 @@ function makeParticles(N){
 
 export function createScene(canvas){
   var ctx=canvas.getContext('2d');
-  var st={W:0,H:0,dpr:1,u:1,pad:0,yM:0,pal:PALETTES.rose,L:null,
+  var st={W:0,H:0,dpr:1,u:1,pad:0,yM:0,pal:PALETTES.blue,L:null,
     cam:{x:.5,y:.4,s:1},tgt:{x:.5,y:.4,s:1},raw:CAMERA.home,camInit:false,strip:0,
     mx:0,my:0,tx:0,ty:0,motion:1,count:10500,burst:0,t:0,angle:0,last:0,raf:0,dead:false,
     blades:[],groups:[],reeds:[],specks:[],ripples:[],    waterWaves:[],nextWaterWave:2};

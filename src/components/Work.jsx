@@ -8,7 +8,7 @@ export default function Work({ theme }) {
   const [category, setCategory] = useState('Photography');
   const [zoomed, setZoomed] = useState(null);
   const preview = useRef(null);
-  const categories = ['Photography', 'Illustrations', 'Others'];
+  const categories = ['Photography', 'Illustrations', 'Design', 'Other works'];
 
   useEffect(() => {
     if (!zoomed) return undefined;
@@ -16,7 +16,11 @@ export default function Work({ theme }) {
       if (e.key === 'Escape') setZoomed(null);
     }
     window.addEventListener('keydown', closeOnEscape);
-    return () => window.removeEventListener('keydown', closeOnEscape);
+    document.documentElement.classList.add('zoom-open');
+    return () => {
+      window.removeEventListener('keydown', closeOnEscape);
+      document.documentElement.classList.remove('zoom-open');
+    };
   }, [zoomed]);
 
   // Keep the preview tied to the row under the pointer, not the last row entered.
@@ -29,7 +33,9 @@ export default function Work({ theme }) {
     preview.current.style.transform = `translate3d(${x}px, ${e.clientY - 150}px, 0)`;
   }
 
-  const projects = category === 'Others' ? w.projects : w[category.toLowerCase()];
+  const projects = category === 'Design'
+    ? w.projects
+    : category === 'Other works' ? w.otherWorks : w[category.toLowerCase()];
   const project = hot >= 0 ? projects[hot] : null;
   const hue = PALETTES[theme].hue + (hot >= 0 ? hot * 16 : 0);
   const zoomImages = zoomed?.project.images?.length
@@ -75,18 +81,26 @@ export default function Work({ theme }) {
           if (!e.currentTarget.contains(e.relatedTarget)) setHot(-1);
         }}
       >
-        {projects.map((p, i) => (
+        {projects.length === 0
+          ? <p className="work-empty">More work coming soon.</p>
+          : projects.map((p, i) => (
           <button
             key={p.title}
             className="proj"
             data-project-index={i}
             type="button"
             onFocus={() => setHot(i)}
-            onClick={() => setZoomed({
-              project: p,
-              hue: PALETTES[theme].hue + i * 16,
-              imageIndex: 0,
-            })}
+            onClick={() => {
+              if (p.href && p.href !== '#') {
+                window.open(p.href, '_blank', 'noopener,noreferrer');
+                return;
+              }
+              setZoomed({
+                project: p,
+                hue: PALETTES[theme].hue + i * 16,
+                imageIndex: 0,
+              });
+            }}
           >
             <span className="pt">{p.title}</span>
             <span className="tags">{p.tags}</span>

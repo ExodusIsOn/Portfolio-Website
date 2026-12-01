@@ -1,10 +1,48 @@
 
 import illustration1 from '../Images/Illustration1.jpeg';
 import illustration2 from '../Images/Illustration2.jpeg';
+import illustration3 from '../Images/Illustration3.jpeg';
 import posterDesign1 from '../Images/PosterDesign1.jpeg';
 import posterdesign2 from '../Images/posterdesign2.jpeg';
 import posterdesign3 from '../Images/posterdesign3.jpeg';
 import posterdesign4 from '../Images/posterdesign4.jpeg';
+import gameTherapyCover from '../Images/game-therapy-cover.png';
+import illustration4 from '../Images/Illustration4.png';
+import illustration5 from '../Images/illustration5.jpeg';
+import illustration6 from '../Images/illustration6.jpeg';
+import illustration7 from '../Images/illustration7.jpeg';
+import differentMedias from '../Images/differentMedias.jpeg';
+import uniqloPackaging1 from '../Images/packaging1.jpeg';
+import uniqloPackaging2 from '../Images/packaging2.jpeg';
+import hwaTaiPackaging1 from '../Images/hwaTaiPackaging1.png';
+import hwaTaiPackaging2 from '../Images/hwaTaiPackaging2.png';
+import event3 from '../Images/event3.jpeg';
+import sports1 from '../Images/sports1.png';
+import sports2 from '../Images/sports2.png';
+import sports3 from '../Images/sports3.png';
+import sports4 from '../Images/sports4.png';
+import flower1 from '../Images/flower1.jpeg';
+import flower2 from '../Images/flower2.jpeg';
+import flower3 from '../Images/flower3.jpeg';
+import flower4 from '../Images/flower4.jpeg';
+import flower5 from '../Images/flower5.jpeg';
+import finding1 from '../Images/finding1.jpeg';
+import finding2 from '../Images/finding2.jpeg';
+import finding3 from '../Images/finding3.jpeg';
+import finding4 from '../Images/finding4.jpeg';
+import finding5 from '../Images/finding5.jpeg';
+import finding6 from '../Images/finding6.jpeg';
+import portrait1 from '../Images/portrait1.jpeg';
+import portrait2 from '../Images/portrait2.jpeg';
+import portrait3 from '../Images/portrait3.jpeg';
+import portrait4 from '../Images/portrait4.jpeg';
+import portrait5 from '../Images/portrait5.jpeg';
+import apologue1 from '../Images/apologue1.jpeg';
+import apologue2 from '../Images/apologue2.jpeg';
+import apologue3 from '../Images/apologue3.jpeg';
+import apologue4 from '../Images/apologue4.jpeg';
+import apologue5 from '../Images/apologue5.jpeg';
+import face from '../Images/face.jpeg';
 
 export const CONFIG = {
   brand: ['XODS'],
@@ -13,47 +51,60 @@ export const CONFIG = {
   email: 'jfarrel2006@gmail.com',
   about: {
     title: 'Hello, I’m Jonathan Farrel,\na creative designer',
+    face,
     bio: [
       'I\u2019m an undergraduate graphic designer who wants to learn more. I see design as a way to express myself and explore issues around the world.',
-      'I work as a creative designer for various clubs and organizations, which has helped me build my teamwork and management skills.'
+      'I work as a creative designer for clubs and organizations, which has helped me build my teamwork and management skills.'
     ],
-    capabilities: ['Photography', 'Graphic Design', 'Creative Coding', 'Motion Graphics'],
+    capabilities: ['Photography', 'Graphic Design', 'Vibe Coding', 'Illustration'],
+    toolsMedia: ['Adobe Photoshop', 'Adobe Illustrator', 'Adobe InDesign', 'Adobe After Effects', 'Figma', 'Visual Code Studio', 'Ibis Paint', 'Canva'],
+    camera: 'OLYMPUS E-M10 Mark II',
     experience: [
-      { yr: '2024 \u2013 now', role: 'Undergraduate Creative Designer', at: 'Sunway University' },
-      { yr: '2021 \u2013 2024', role: 'Building Photography Profile', at: 'Self-employed' },
-      { yr: '2019 \u2013 2021', role: 'Freelance Illustrator', at: 'Self-employed' }
+      { yr: '2025 \u2013 now', role: 'Graphic designer and photographer for PPI Sunway organization', at: 'Sunway University' },
+      { yr: '2024 \u2013 now', role: 'Undergraduate Design Communication Student', at: 'Sunway University' },
+      { yr: '2021 \u2013 now', role: 'Building Photography Profile', at: 'Self-employed' },
+      { yr: '2021 \u2013 2023', role: ' Illustrator as Hobbyist', at: 'Self-employed' }
     ]
   },
   work: {
     title: 'Selected work from 2020 on',
     photography: [
-      { title: 'Golden Hour', tags: 'Portrait, Photography', year: '2025', href: '#' },
-      { title: 'Quiet Streets', tags: 'Street photography', year: '2024', href: '#' },
-      { title: 'Between Tides', tags: 'Landscape, Photography', year: '2023', href: '#' }
+      { title: 'Flower Series', tags: 'Macro Shooting', year: '2026', href: '#', images: [flower1, flower2, flower3, flower4, flower5] },
+      { title: 'Sports Photography', tags: 'Organization Sports Events', year: '2026', href: '#', images: [event3, sports1, sports2, sports3, sports4] },
+      { title: 'Travel Photos', tags: 'Landscape, Background, etc', year: '2024-2026', href: '#', images: [finding1, finding2, finding3, finding4, finding5, finding6] },
+      { title: 'Portraits', tags: 'Taking Images of People', year: '2024-2026', href: '#', images: [portrait1, portrait2, portrait3, portrait4, portrait5] }
     ],
     illustrations: [
-      { title: 'Wild Bloom', tags: 'Digital illustration', year: '2025', href: '#' },
+      { title: 'Character designs', tags: 'Digital illustration', year: '2024-2026', href: '#', images: [illustration4, illustration5, illustration6, illustration7] },
       { title: 'Wings Of Prey', tags: 'Digital Illustration', year: '2025', href: '#', images: [illustration1, illustration2] },
-      { title: 'Soft Shapes', tags: 'Character design', year: '2023', href: '#' }
+      { title: 'Past Digital Drawings', tags: 'Digital Illustrations', year: '2022-2024', href: '#', images: [illustration3] },
+      { title: 'Different medias', tags: 'Pencil art, Watercolor, etc.', year: '2023-2026', href: '#', images: [differentMedias] }
     ],
     projects: [
       { title: 'Event Poster Design', tags: 'Designing for an event', year: '2026', href: '#', images: [posterDesign1, posterdesign2, posterdesign3, posterdesign4] },
-      { title: 'Sports Event Posters', tags: 'Creating posters for an organization', year: '2026', href: '#', },
-      { title: 'Lumen', tags: 'E-commerce launch', year: '2025', href: '#' },
-      { title: 'Northbound', tags: 'Editorial site, motion', year: '2024', href: '#' },
-      { title: 'Halcyon', tags: 'Mobile app, branding', year: '2023', href: '#' }
-    ]
+      { title: 'Interactive Book Design', tags: 'Interactive Book PDF', year: '2025', href: '/G11_Jonathan-Farrel-Wijaya-Interactive-PDF.pdf', images: [gameTherapyCover] },
+      { title: 'HWA TAI Packaging', tags: 'Packaging Design', year: '2025', href: '#', images: [hwaTaiPackaging1, hwaTaiPackaging2] },
+      { title: 'UNIQLO PACKAGING\n& POP DESIGN', tags: 'Packaging Design', year: '2025', href: '#', images: [uniqloPackaging1, uniqloPackaging2] },
+      {
+        title: 'Branding Project',
+        tags: 'Collaborating with Interior design student to help create their brand',
+        year: '2023',
+        href: '#',
+        images: [apologue1, apologue2, apologue3, apologue4, apologue5]
+      }
+    ],
+    otherWorks: []
   },
   contact: {
     title: 'Let\u2019s make something together',
     socials: [
-      { label: 'Instagram', href: '#' },
-      { label: 'LinkedIn', href: '#' }
+      { label: 'Instagram', href: 'https://www.instagram.com/jonath._.n?gwpx=MW0wYmxjcTRjejMwaw==' },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jonathan-farrel-545520411/' }
     ]
   }
 };
 
-/* ---- PALETTES (rose is the default; blue, green, and B&W are Settings options) ---- */
+/* ---- PALETTES (blue is the default; green and B&W are Settings options) ---- */
 export const PALETTES = {
   blue: {
     bg: '#0a1a6b', accent: '#8dbbff', veil: '6,20,84', hue: 215,
@@ -74,16 +125,6 @@ export const PALETTES = {
     water: [[152,220,200],[104,186,164],[54,132,120]],
     grassDark: [4,52,38], grassLight: [42,170,100],
     p1: [24,214,150], p3: [18,140,214]
-  },
-  rose: {
-    bg: '#6b0a2e', accent: '#ffb3c9', veil: '84,6,38', hue: 345,
-    skyTop: [236,106,150], skyMid: [250,158,186], skyBot: [254,212,224],
-    cloud: [255,238,243], tint: [238,158,214], glow: [255,244,247],
-    rockLit: [188,84,120], rockDark: [112,34,72], fog: [250,196,214],
-    hillTop: [212,40,88], hillBot: [124,12,52],
-    water: [[246,172,198],[228,122,162],[178,62,114]],
-    grassDark: [98,8,42], grassLight: [238,78,124],
-    p1: [255,136,150], p3: [222,62,152]
   },
   bw: {
     bg: '#181818', accent: '#e5e5e5', veil: '20,20,20', hue: 0,

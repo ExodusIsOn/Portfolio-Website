@@ -44,7 +44,7 @@ export default function Nav({ route, theme, setTheme, motion, setMotion, detail,
             <div className={'panel' + (open ? ' open' : '')} role="dialog" aria-label="Settings" aria-hidden={!open}>
               <div className="row">
                 <span>Colour</span>
-                <Seg label="Colour" value={theme} onChange={setTheme} options={[['rose', 'Rose'], ['blue', 'Blue'], ['green', 'Green'], ['bw', 'B&W']]} />
+                <Seg label="Colour" value={theme} onChange={setTheme} options={[['blue', 'Blue'], ['green', 'Green'], ['bw', 'B&W']]} />
               </div>
               <div className="row">
                 <span>Motion</span>

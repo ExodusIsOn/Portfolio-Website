@@ -9,8 +9,8 @@ export default function About() {
         <h1 className="page-title about-title rise" style={{ '--i': 1 }}>
           {a.title.split('\n').map((line) => <span key={line}>{line}</span>)}
         </h1>
-        <div className="about-image" role="img" aria-label="Image placeholder">
-          <span>Image<br />placeholder</span>
+        <div className="about-image">
+          <img src={a.face} alt="Jonathan Farrel Wijaya" />
         </div>
       </div>
       <div className="enter">
@@ -39,6 +39,18 @@ export default function About() {
               </div>
             ))}
           </div>
+        </section>
+
+        <section className="sec">
+          <h2>Tools &amp; media</h2>
+          <ul className="caps">
+            {a.toolsMedia.map((tool) => <li key={tool}>{tool}</li>)}
+          </ul>
+        </section>
+
+        <section className="sec">
+          <h2>Camera</h2>
+          <p className="prose">{a.camera}</p>
         </section>
       </div>
     </Page>

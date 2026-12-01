@@ -14,7 +14,10 @@ export default function App() {
   const route = useRoute();
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-  const [theme, setTheme] = useState(() => store.get('colour', 'rose'));
+  const [theme, setTheme] = useState(() => {
+    const saved = store.get('colour', 'blue');
+    return Object.prototype.hasOwnProperty.call(PALETTES, saved) ? saved : 'blue';
+  });
   const [motion, setMotion] = useState(() => store.get('motion', reduced ? 'off' : 'on') === 'on');
   const [detail, setDetail] = useState(() => store.get('detail', 'high'));
   const [sound, toggleSound] = useAmbient();
