@@ -100,7 +100,7 @@ export const CONFIG = {
     workContact: { label: 'Work Contact', phone: '+60 1115676607' },
     socials: [
       { label: 'Instagram', href: 'https://www.instagram.com/jonath._.n?gwpx=MW0wYmxjcTRjejMwaw==' },
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jonathan-farrel-545520411/' }
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jonathan-farrel-wijaya-545520411/' }
     ]
   }
 };
