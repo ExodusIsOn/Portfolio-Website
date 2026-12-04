@@ -53,17 +53,17 @@ export const CONFIG = {
     title: 'Hello, I’m Jonathan Farrel,\na creative designer',
     face,
     bio: [
-      'I\u2019m an undergraduate graphic designer who wants to learn more. I see design as a way to express myself and explore issues around the world.',
+      'I\u2019m a Design Communication student who loves using art as a way to express myself and others. Graphic design and photography are my passions.',
       'I work as a creative designer for clubs and organizations, which has helped me build my teamwork and management skills.'
     ],
     capabilities: ['Photography', 'Graphic Design', 'Vibe Coding', 'Illustration'],
-    toolsMedia: ['Adobe Photoshop', 'Adobe Illustrator', 'Adobe InDesign', 'Adobe After Effects', 'Figma', 'Visual Code Studio', 'Ibis Paint', 'Canva'],
+    toolsMedia: ['Adobe Photoshop', 'Adobe Illustrator', 'Adobe InDesign', 'Adobe After Effects', 'Figma', 'Visual Studio Code ', 'Ibis Paint', 'Canva'],
     camera: 'OLYMPUS E-M10 Mark II',
     experience: [
       { yr: '2025 \u2013 now', role: 'Graphic designer and photographer for PPI Sunway organization', at: 'Sunway University' },
       { yr: '2024 \u2013 now', role: 'Undergraduate Design Communication Student', at: 'Sunway University' },
       { yr: '2021 \u2013 now', role: 'Building Photography Profile', at: 'Self-employed' },
-      { yr: '2021 \u2013 2023', role: ' Illustrator as Hobbyist', at: 'Self-employed' }
+      { yr: '2021 \u2013 2023', role: ' Illustrator as a Hobbyist', at: 'Self-employed' }
     ]
   },
   work: {
@@ -78,7 +78,7 @@ export const CONFIG = {
       { title: 'Character designs', tags: 'Digital illustration', year: '2024-2026', href: '#', images: [illustration4, illustration5, illustration6, illustration7] },
       { title: 'Wings Of Prey', tags: 'Digital Illustration', year: '2025', href: '#', images: [illustration1, illustration2] },
       { title: 'Past Digital Drawings', tags: 'Digital Illustrations', year: '2022-2024', href: '#', images: [illustration3] },
-      { title: 'Different medias', tags: 'Pencil art, Watercolor, etc.', year: '2023-2026', href: '#', images: [differentMedias] }
+      { title: 'Different media', tags: 'Pencil art, Watercolor, etc.', year: '2023-2026', href: '#', images: [differentMedias] }
     ],
     projects: [
       { title: 'Event Poster Design', tags: 'Designing for an event', year: '2026', href: '#', images: [posterDesign1, posterdesign2, posterdesign3, posterdesign4] },
@@ -87,7 +87,7 @@ export const CONFIG = {
       { title: 'UNIQLO PACKAGING\n& POP DESIGN', tags: 'Packaging Design', year: '2025', href: '#', images: [uniqloPackaging1, uniqloPackaging2] },
       {
         title: 'Branding Project',
-        tags: 'Collaborating with Interior design student to help create their brand',
+        tags: 'Collaborating with an interior design student to help create their brand',
         year: '2023',
         href: '#',
         images: [apologue1, apologue2, apologue3, apologue4, apologue5]
