@@ -30,7 +30,7 @@ html[data-route=work] .veil-full{opacity:1}
 html:not([data-route=home]) .veil-bottom{opacity:0}
 
 /* ---------- nav ---------- */
-.nav{position:fixed;top:0;left:0;right:0;z-index:20;height:96px;padding:0 var(--pad);display:flex;align-items:center;font-family:var(--mono);font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;height:96px;padding:0 var(--pad);display:flex;align-items:center;font-family:var(--mono);font-size:20px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
 html.zoom-open[data-theme=blue]{--zoom-bg:3,8,24}
 html.zoom-open[data-theme=green]{--zoom-bg:2,12,9}
 html.zoom-open[data-theme=bw]{--zoom-bg:5,5,5}
