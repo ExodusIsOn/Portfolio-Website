@@ -8,8 +8,6 @@ import About from './components/About.jsx';
 import Work from './components/Work.jsx';
 import Contact from './components/Contact.jsx';
 
-const TITLE_PREFIX = { home: '', about: 'About — ', work: 'Work — ', contact: 'Contact — ' };
-
 export default function App() {
   const route = useRoute();
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -43,7 +41,7 @@ export default function App() {
   // Route -> <html data-route> (drives the veil in CSS) and the tab title
   useEffect(() => {
     document.documentElement.dataset.route = route;
-    document.title = `${TITLE_PREFIX[route]}${CONFIG.brand.join('')} — creative developer`;
+    document.title = 'Jonathan Farrel Wijaya, Graphic Design & Photography';
   }, [route]);
 
   return (
